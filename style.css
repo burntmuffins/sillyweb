@@ -51,7 +51,7 @@ div {
 
 .textnext2img {
 	display: flex;
-	align-items: bottom;
+	align-items: center;
 	gap: 10px;
 }
 
